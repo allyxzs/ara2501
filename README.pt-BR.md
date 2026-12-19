@@ -18,6 +18,6 @@ Abra `index.html` em qualquer navegador. Sem build, sem conta, sem servidor. Rep
 `node tests/run.mjs`
 
 ## Limites honestos
-Um conjunto pequeno e curado de fatos para aprender e brincar, não uma referência completa. Pontos, favoritos e notas vivem só neste navegador e somem se os dados do site forem apagados. Há workflows de CI e de GitHub Pages em `.github/workflows/`; se estão ativos e verdes no GitHub deve ser conferido na aba Actions do repositório — este README não afirma uma página ao vivo.
+Um conjunto pequeno e curado de fatos para aprender e brincar, não uma referência completa. Pontos, favoritos e notas vivem só neste navegador e somem se os dados do site forem apagados. CI e GitHub Pages não são afirmados como ativos. Se `.github/workflows/` estiver presente neste repositório, confira o estado na aba Actions; se estiver ausente, essa rota de publicação foi recusada pela integração do GitHub e segue como pendência. Este README não afirma uma página ao vivo.
 
 MIT · ARA 25xx · Hub da família: https://github.com/allyxzs/ara2599
